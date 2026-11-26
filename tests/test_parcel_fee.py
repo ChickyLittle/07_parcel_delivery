@@ -37,3 +37,4 @@ def test_delivery_fee_raises_expected_error(weight, error):
     # Act & Assert
     with pytest.raises(error):
         delivery_fee(weight)
+
